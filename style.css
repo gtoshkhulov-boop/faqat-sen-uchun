@@ -1,0 +1,491 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap');
+
+
+:root {
+    --pink: #ff9bc7;
+    --light-pink: #ffd6e8;
+    --rose: #e85b98;
+    --gold: #e9c99b;
+    --white: #fff0f6;
+    --dark: #100711;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    padding: 30px 20px;
+    overflow-x: hidden;
+
+    font-family: 'Poppins', sans-serif;
+    color: var(--white);
+
+    background:
+        radial-gradient(ellipse at 15% 10%, #59203f, transparent 40%),
+        radial-gradient(ellipse at 90% 90%, #45152e, transparent 40%),
+        linear-gradient(135deg, #09050a, #210c1b, #100711);
+
+    background-attachment: fixed;
+}
+
+
+header {
+    position: relative;
+    overflow: hidden;
+
+    max-width: 1050px;
+    margin: 30px auto 55px;
+    padding: 75px 25px;
+
+    text-align: center;
+
+    background: rgba(255, 255, 255, 0.055);
+
+    border: 1px solid rgba(255, 170, 210, 0.25);
+    border-radius: 28px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow:
+        0 20px 60px rgba(0, 0, 0, 0.3),
+        0 0 35px rgba(255, 80, 150, 0.12);
+
+    animation: fadeDown 1.2s ease both;
+}
+
+header::before {
+    content: "✦";
+
+    position: absolute;
+    top: 20px;
+    left: 25px;
+
+    color: var(--gold);
+    font-size: 32px;
+
+    animation: sparkle 4s infinite;
+}
+
+header::after {
+    content: "♡";
+
+    position: absolute;
+    right: 25px;
+    bottom: 15px;
+
+    color: var(--pink);
+    font-size: 45px;
+    opacity: 0.25;
+
+    animation: float 5s infinite ease-in-out;
+}
+
+.h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(35px, 7vw, 72px);
+    font-weight: 700;
+
+    color: var(--light-pink);
+    letter-spacing: 3px;
+
+    text-shadow:
+        0 0 12px rgba(255, 120, 180, 0.8),
+        0 0 35px rgba(255, 50, 140, 0.4);
+
+    animation: glow 3s infinite alternate;
+}
+
+.p1 {
+    margin-top: 22px;
+
+    font-size: clamp(13px, 2vw, 18px);
+    letter-spacing: 2px;
+
+    color: #ffe5f0;
+}
+
+.p9 {
+    margin-top: 15px;
+
+    font-size: 14px;
+    font-style: italic;
+
+    color: #eeb5ce;
+}
+
+
+section {
+    position: relative;
+
+    max-width: 1050px;
+    margin: auto;
+    padding: 55px 45px;
+
+    background: rgba(255, 255, 255, 0.05);
+
+    border: 1px solid rgba(255, 170, 210, 0.25);
+    border-radius: 28px;
+
+    backdrop-filter: blur(15px);
+
+    box-shadow:
+        0 20px 65px rgba(0, 0, 0, 0.3),
+        0 0 40px rgba(255, 70, 150, 0.1);
+
+    animation: fadeUp 1.5s ease both;
+}
+
+
+.h2 {
+    font-family: 'Playfair Display', serif;
+
+    font-size: clamp(25px, 4vw, 42px);
+    text-align: center;
+
+    color: var(--light-pink);
+
+    margin-bottom: 30px;
+
+    text-shadow: 0 0 20px rgba(255, 100, 170, 0.5);
+}
+
+.h2::after {
+    content: "✧  ♡  ✧";
+
+    display: block;
+
+    margin-top: 15px;
+
+    color: var(--gold);
+    font-size: 18px;
+    letter-spacing: 8px;
+}
+
+.p2 {
+    margin-bottom: 35px;
+
+    color: #edc0d5;
+    font-size: 15px;
+    line-height: 2.1;
+
+    text-align: center;
+}
+
+
+
+section div {
+    position: relative;
+    overflow: hidden;
+
+    padding: 35px;
+
+    background: linear-gradient(135deg,
+            rgba(255, 120, 180, 0.1),
+            rgba(255, 255, 255, 0.025));
+
+    border: 1px solid rgba(255, 170, 210, 0.18);
+    border-left: 4px solid var(--pink);
+
+    border-radius: 18px;
+
+    box-shadow:
+        0 12px 35px rgba(0, 0, 0, 0.2),
+        inset 0 0 25px rgba(255, 100, 170, 0.03);
+
+    transition: transform 0.4s ease,
+        box-shadow 0.4s ease;
+}
+
+section div::before {
+    content: "❝";
+
+    position: absolute;
+    top: -12px;
+    right: 15px;
+
+    font-family: Georgia, serif;
+    font-size: 95px;
+
+    color: rgba(255, 180, 215, 0.09);
+
+    pointer-events: none;
+}
+
+section div:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 18px 45px rgba(255, 70, 150, 0.13),
+        inset 0 0 25px rgba(255, 100, 170, 0.05);
+}
+
+.p3 {
+    position: relative;
+    z-index: 1;
+
+    color: #ffebf3;
+
+    font-size: 16px;
+    line-height: 2.35;
+    letter-spacing: 0.2px;
+
+    text-align: justify;
+    overflow-wrap: break-word;
+}
+
+
+footer {
+    max-width: 1050px;
+    margin: 50px auto 15px;
+    padding: 35px 20px;
+
+    text-align: center;
+}
+
+footer h2 {
+    font-family: 'Playfair Display', serif;
+
+    font-size: clamp(21px, 4vw, 32px);
+    line-height: 1.8;
+
+    color: var(--light-pink);
+
+    text-shadow:
+        0 0 15px rgba(255, 100, 170, 0.5),
+        0 0 35px rgba(255, 50, 140, 0.2);
+}
+
+
+.f {
+    margin: 25px 0;
+
+    text-align: center;
+
+    font-size: 38px;
+    letter-spacing: 10px;
+
+    filter: drop-shadow(0 0 12px #ff4e9b);
+
+    animation: heartbeat 2s infinite ease-in-out;
+}
+
+
+@keyframes fadeDown {
+    from {
+        opacity: 0;
+        transform: translateY(-30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes fadeUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 10px #ff80b5;
+    }
+
+    to {
+        text-shadow:
+            0 0 20px #ff80b5,
+            0 0 45px #ff3095;
+    }
+}
+
+@keyframes heartbeat {
+
+    0%,
+    100% {
+        transform: scale(1);
+    }
+
+    50% {
+        transform: scale(1.12);
+    }
+}
+
+@keyframes sparkle {
+
+    0%,
+    100% {
+        transform: rotate(0deg);
+        opacity: 0.4;
+    }
+
+    50% {
+        transform: rotate(180deg);
+        opacity: 1;
+    }
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+
+
+@media screen and (max-width: 900px) {
+    body {
+        padding: 22px 16px;
+    }
+
+    header {
+        padding: 55px 20px;
+    }
+
+    section {
+        padding: 40px 28px;
+    }
+
+    .p3 {
+        font-size: 15px;
+        line-height: 2.2;
+    }
+}
+
+
+@media screen and (max-width: 600px) {
+    body {
+        padding: 13px 11px;
+        background-attachment: scroll;
+    }
+
+    header {
+        margin: 15px auto 25px;
+        padding: 42px 14px;
+        border-radius: 22px;
+    }
+
+    .h1 {
+        font-size: 33px;
+        letter-spacing: 1px;
+    }
+
+    .p1 {
+        font-size: 12px;
+        letter-spacing: 1px;
+    }
+
+    .p9 {
+        font-size: 12px;
+    }
+
+    section {
+        padding: 30px 16px;
+        border-radius: 22px;
+    }
+
+    .h2 {
+        font-size: 24px;
+    }
+
+    .p2 {
+        font-size: 13px;
+    }
+
+    section div {
+        padding: 20px 15px;
+    }
+
+    .p3 {
+        font-size: 14px;
+        line-height: 2.1;
+        text-align: left;
+    }
+
+    footer {
+        margin-top: 25px;
+        padding: 20px 8px;
+    }
+
+    footer h2 {
+        font-size: 21px;
+    }
+
+    .f {
+        font-size: 28px;
+        letter-spacing: 6px;
+    }
+}
+
+
+@media screen and (max-width: 380px) {
+    .h1 {
+        font-size: 27px;
+    }
+
+    .h2 {
+        font-size: 21px;
+    }
+
+    .p3 {
+        font-size: 13px;
+    }
+
+    section {
+        padding: 23px 12px;
+    }
+
+    header {
+        padding: 35px 10px;
+    }
+}
+
+
+
+@media screen and (min-width: 1400px) {
+
+    header,
+    section,
+    footer {
+        max-width: 1150px;
+    }
+
+    .p3 {
+        font-size: 18px;
+        line-height: 2.4;
+    }
+}
+
+
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        animation: none !important;
+        transition: none !important;
+        scroll-behavior: auto !important;
+    }
+}
